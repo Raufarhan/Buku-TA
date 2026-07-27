@@ -1,0 +1,226 @@
+\chapter{TINJAUAN PUSTAKA}
+
+% Ubah konten-konten berikut sesuai dengan isi dari tinjauan pustaka
+\section{Hasil penelitian/perancangan terdahulu}
+Pada bagian ini dijelaskan beberapa penelitian terdahulu yang berkaitan dengan keamanan chatbot.
+
+\subsection{\textit{Chatbots: Security, privacy, data protection, and social aspects}}
+
+Penelitian ini membahas secara komprehensif aspek keamanan, privasi, perlindungan data, serta implikasi sosial dari penggunaan \textit{chatbot}. Studi ini menyoroti bahwa meskipun \textit{chatbot} semakin banyak digunakan dalam berbagai sektor seperti perbankan, kesehatan, dan layanan publik. teknologi ini masih menghadapi tantangan serius terkait kebocoran data, serangan siber, serta kepatuhan terhadap regulasi seperti \textit{GDPR}. Penulis menguraikan berbagai ancaman keamanan, mulai dari kebutuhan autentikasi dan otorisasi, pentingnya enkripsi \textit{end-to-end}, hingga praktik penghapusan otomatis pesan yang berisi data sensitif. 
+
+Selain itu, penelitian ini juga menekankan risiko sosial seperti penyalahgunaan \textit{chatbot} untuk \textit{phishing}, \textit{smishing}, maupun manipulasi opini publik. Dengan demikian, penelitian ini memberikan landasan penting mengenai kerentanan \textit{chatbot} modern yang berbasis \textit{LLM}, sekaligus menawarkan praktik mitigasi untuk mengurangi risiko keamanan dan privasi \cite{Hasal2021}.
+
+
+\subsection{\textit{Prompt Injection attack against LLM-integrated Applications}}
+
+Penelitian ini membahas secara mendalam kerentanan aplikasi yang mengintegrasikan \textit{Large Language Models (LLM)} terhadap serangan \textit{prompt injection}, yaitu teknik manipulasi \textit{input} yang bertujuan untuk mengubah perilaku model dari yang telah ditentukan oleh \textit{developer}. Studi ini diawali dengan analisis terhadap sepuluh aplikasi komersial berbasis \textit{LLM}, yang menunjukkan bahwa metode \textit{prompt injection} konvensional hanya berhasil mengeksploitasi dua aplikasi. Berdasarkan keterbatasan tersebut, penulis mengembangkan metode baru bernama \textit{HOUYI}, sebuah pendekatan \textit{black-box prompt injection} yang terdiri dari tiga komponen utama: \textit{framework component} (prompt yang tampak normal), \textit{separator component} (pemisah konteks), dan \textit{disruptor component} (perintah berbahaya).
+
+\textit{HOUYI} dirancang untuk menyusun \textit{prompt injection} yang mampu mengelabui sistem tanpa perlu akses langsung ke struktur internal aplikasi. Dalam evaluasinya terhadap 36 aplikasi nyata, \textit{HOUYI} berhasil mengeksploitasi 31 aplikasi dengan tingkat keberhasilan mencapai 86,1\%, termasuk aplikasi populer seperti \textit{Notion}. Eksploitasi ini mencakup kebocoran \textit{prompt} internal (\textit{prompt leaking}) dan penyalahgunaan sumber daya komputasi \textit{LLM} (\textit{prompt abuse}), yang berpotensi menimbulkan kerugian finansial besar bagi penyedia layanan.
+
+Penelitian ini juga menguji berbagai strategi mitigasi yang telah ada, seperti \textit{instruction defense}, \textit{sandwich defense}, dan \textit{XML tagging}, namun menunjukkan bahwa sebagian besar masih rentan terhadap serangan yang dirancang oleh \textit{HOUYI} \cite{Liu2024}. 
+
+
+\subsection{\textit{Review of Chatbot Security Systems}}
+
+Dalam studi ini menyajikan tinjauan komprehensif terhadap berbagai arsitektur dan aplikasi \textit{chatbot}, serta mengidentifikasi kelemahan utama dalam sistem keamanan dan privasi yang digunakan. Studi ini menyoroti bahwa \textit{chatbot}, sebagai implementasi dari teknologi \textit{LLM}, rentan terhadap berbagai ancaman seperti \textit{spoofing}, manipulasi data, dan pencurian informasi pribadi. Berbagai teknik mitigasi seperti autentikasi dua faktor, enkripsi \textit{end-to-end}, dan penghapusan otomatis pesan sensitif diusulkan untuk meningkatkan keamanan.
+
+Penelitian ini juga mengkaji keterbatasan teknologi \textit{chatbot} yang ada, termasuk ketidakmampuan mengenali aksen, kurangnya pembaruan otomatis, dan tantangan dalam pengelolaan data besar \cite{Eltahir2022}. 
+
+
+\subsection{\textit{A Systematic Literature Review of Information Security in Chatbots}}
+
+Dalam studi ini menyajikan tinjauan komprehensif terhadap ancaman keamanan yang dihadapi oleh \textit{chatbot}, termasuk yang berbasis \textit{Large Language Model} seperti \textit{ChatGPT}. Studi ini mengidentifikasi berbagai vektor serangan umum, seperti input berbahaya, pelacakan pengguna, serangan kontekstual, dan kebocoran data. Untuk mengatasi risiko tersebut, solusi seperti enkripsi \textit{end-to-end}, teknologi \textit{blockchain}, serta kontrol organisasi dan teknis diusulkan.
+
+Selain itu, penelitian ini menekankan pentingnya menjaga kepercayaan pengguna dan privasi sebagai faktor utama dalam keberhasilan adopsi \textit{chatbot}. Taksonomi yang dikembangkan dalam studi ini mengelompokkan isu keamanan \textit{chatbot} ke dalam empat tema utama: ancaman teknis, solusi mitigasi, kepercayaan dan privasi, serta isu etika dan sosial budaya \cite{Yang2023}.
+
+
+\section{Teori/Konsep Dasar}
+
+\subsection{Vektor Serangan Umum pada LLM}
+
+Seiring dengan semakin luasnya penerapan \textit{Large Language Models (LLMs)} di berbagai sektor, ancaman dan kerentanan keamanan yang terkait dengan penggunaannya juga turut meningkat. Model-model ini sangat rentan terhadap berbagai jenis serangan, di mana bahkan modifikasi kecil yang disengaja pada data masukkan dapat secara signifikan mengubah keluaran model, sehingga berpotensi menimbulkan masalah kritis seperti kesalahan pengenalan dan pelanggaran privasi. Serangan tersebut dapat terjadi baik pada tahap pelatihan maupun setelah model selesai dilatih. Kerentanan ini menimbulkan risiko yang besar tidak hanya terhadap keandalan dan keamanan sistem kecerdasan buatan, tetapi juga terhadap keamanan serta privasi pengguna yang berinteraksi dengan model-model tersebut \cite{Aguilera-Martinez2025}.
+
+\subsection{\textit{Chatbot}}
+
+\textit{Chatbot} merupakan sebuah aplikasi komputer yang dirancang untuk berinteraksi dengan pengguna melalui teks. Saat ini, \textit{chatbot} banyak digunakan untuk keperluan praktis seperti layanan bantuan daring, asisten pribadi, maupun pencarian informasi, sehingga dapat dikategorikan sebagai agen percakapan atau \textit{conversational agent} \cite{Rahayu2020}. Istilah lain yang kerap digunakan untuk menyebut \textit{chatbot} antara lain \textit{chat robot, bot, chatterbot, botchatting, chatterbox, V-host, V-people,} agen, hingga manusia virtual. Di balik pengoperasian \textit{chatbot} terdapat seorang \textit{botmaster}, yaitu individu yang bertugas merancang karakteristik \textit{chatbot} dan mengelolanya sebelum diluncurkan ke publik melalui jaringan internet \cite{Bahartyan2020}.
+ 
+
+
+\subsection{\textit{Large Language Model}}
+
+\textit{Large Language Model} (LLM) adalah jenis model yang dilatih menggunakan pendekatan \textit{deep learning} pada kumpulan data teks dalam jumlah besar, dengan tujuan memahami pola serta struktur bahasa. \textit{LLM} memiliki kemampuan untuk memahami, menganalisis, dan menghasilkan teks dalam bahasa alami sesuai dengan berbagai konteks. Salah satu contoh \textit{LLM}, yaitu \textit{Gemini}, telah menunjukkan kemampuan yang signifikan dalam menyelesaikan berbagai tugas berbasis teks melalui teknologi \textit{Natural Language Processing} (NLP). \textit{Gemini AI} dapat digunakan untuk menyusun kerangka dokumen yang sesuai dengan kebutuhan pengguna serta memberikan masukan atau rekomendasi dalam penulisan \cite{Islamawan2025}.
+Sementara itu, \textit{LLaMA} adalah model bahasa besar berbasis arsitektur transformer yang dikembangkan oleh Meta untuk berbagai aplikasi \textit{NLP}. Meskipun ukurannya lebih kecil dan dilatih menggunakan data publik, \textit{LLaMA} mampu bersaing dengan model-model canggih seperti \textit{GPT-3, Chinchilla, dan PaLM.}
+Untuk meningkatkan performa \textit{LLM} dalam tugas-tugas spesifik, terutama di Indonesia, digunakan pendekatan \textit{Retrieval-Augmented Generation (RAG)}, yaitu metode yang memperkaya model dengan informasi eksternal yang relevan \cite{Ahadi2025}.
+
+
+\subsection{\textit{Prompt Injection}}
+
+\textit{Prompt Injection} merupakan jenis serangan yang bertujuan untuk memasukkan instruksi atau data berbahaya ke dalam input aplikasi yang menggunakan model bahasa besar (LLM), sehingga model menghasilkan respons yang sesuai dengan kehendak penyerang \cite{Liu2025}. Teknik ini bekerja dengan cara mengecoh model agar mengabaikan instruksi asli dari sistem dan justru mengikuti perintah yang diberikan oleh pengguna. Serangan ini memanfaatkan kemampuan \textit{LLM} dalam menuruti instruksi, sekaligus mengeksploitasi kelemahannya dalam membedakan antara perintah sistem dan input dari pengguna \cite{Chen2024}.
+
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.2]{gambar/pi (1).jpg}
+  % Keterangan gambar yang diinputkan
+  \caption{Alur Prompt Injection \cite{evidentlyai_prompt_injection_2025}}
+  % Label referensi dari gambar yang diinputkan
+  \label{fig:prompt-injection-flow}
+\end{figure}
+
+\subsubsection{Override Instruction}
+Tingginya sensitivitas terhadap \textit{prompt} yang memungkinkan fleksibilitas ini juga dapat membuka celah kerentanan keamanan baru. Secara khusus, serangan \textit{prompt injection} memanfaatkan ketergantungan model pada masukan berbasis teks dengan merancang \textit{prompt} yang bersifat \textit{adversarial}, sehingga mampu memanipulasi atau bahkan mengesampingkan instruksi yang semestinya diikuti. Hal ini berpotensi memicu perilaku yang tidak diinginkan atau berbahaya. Ancaman semacam ini dapat mengganggu keandalan sistem pengambilan keputusan berbasis \textit{AI}, merusak integritas informasi, serta meningkatkan risiko kebocoran data pribadi yang sensitif \cite{Duarte2026}.
+
+\subsubsection{Role Hijacking}
+Kerentanan ini timbul dari interaksi antara adanya hak istimewa peran yang telah dirancang dengan kelemahan struktural, sementara model membedakannya berdasarkan gaya bahasa, bukan penanda formal. Fenomena ini disebut sebagai kebingungan peran/Role Confusion, yaitu kondisi ketika gaya komunikasi yang menyerupai suatu peran tidak dapat dibedakan dari benar-benar menjalankan peran tersebut. Dengan demikian, kebingungan peran bukan merupakan hasil keputusan sadar dari model, melainkan akibat dari kegagalan pada struktur sistem itu sendiri \cite{Ye2026}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{gambar/prompt injection/image.png}
+    \caption{Ilustrasi role hijacking pada prompt injection \cite{ye2026promptinjectionroleconfusion}}
+    \label{fig:role-confusion}
+\end{figure}
+
+\subsubsection{Data Exfiltration}
+Penyerang dapat menyisipkan instruksi berbahaya ke dalam input yang pada akhirnya dapat menimbulkan dampak serius, seperti kebocoran data. \textit{Prompt injection} menjadi ancaman krusial terutama dalam konteks ketika \textit{LLM} digunakan untuk mengelola informasi sensitif, seperti catatan keuangan, riwayat transaksi, atau data identitas pribadi. Risiko ini semakin meningkat saat \textit{LLM} diterapkan dalam aplikasi dunia nyata misalnya agen AI yang menangani transaksi keuangan dimana setiap insiden kebocoran data berpotensi menimbulkan konsekuensi yang signifikan. Serangan-serangan ini berbahaya karena umumnya tidak memerlukan tingkat keahlian teknis yang tinggi. Teknik manipulasi \textit{prompt} yang bersifat halus seperti pengaburan atau \textit{obfuscation}, pemecahan \textit{payload}, atau penggunaan instruksi yang disandikan dapat dengan mudah melewati mekanisme sanitasi \textit{input} maupun \textit{intent filters} \cite{Alizadeh}.
+
+\subsubsection{Prompt Leak}
+\textit{Prompt Leaking} didefinisikan sebagai tindakan mengalihkan tujuan awal sebuah \textit{prompt} menjadi tujuan baru, yaitu menampilkan sebagian atau seluruh isi \textit{prompt} tersebut. Pengguna yang berniat jahat dapat memanfaatkan teknik ini untuk menyalin \textit{prompt} dari suatu aplikasi tertentu, yang sering kali merupakan komponen paling berharga dalam aplikasi berbasis model lain \cite{Perez2022}.
+
+\subsubsection{XSS}
+Injeksi \textit{prompt} yang diperkuat oleh \textit{XSS} merupakan serangan yang mengombinasikan teknik \textit{Cross-Site Scripting} dengan manipulasi \textit{prompt} untuk mengeksploitasi aplikasi web berbasis AI. Dalam kasus \textit{DeepSeek}, ditunjukkan bahwa injeksi \textit{prompt} dapat digunakan untuk menghasilkan kode \textit{JavaScript} berbahaya yang mampu melewati mekanisme perlindungan \textit{XSS} konvensional, sehingga memungkinkan pencurian token autentikasi \cite{Mchugh2025}.
+
+\subsubsection{SQL Injection}
+Injeksi \textit{SQL} melalui \textit{prompt} terjadi ketika \textit{prompt} berbahaya mendorong sistem AI untuk menghasilkan kueri \textit{SQL} yang mengeksekusi operasi basis data secara tidak sah. Serangan ini memanfaatkan kesenjangan semantik antara bahasa alami dan proses pembentukan \textit{SQL}, sehingga mampu menghindari atau melewati mekanisme pengamanan tradisional \cite{Mchugh2025}.
+
+\subsubsection{Encoding}
+\textit{Encoding} merupakan proses mengubah karakter atau simbol \textit{input} ke dalam bentuk lain berdasarkan aturan tertentu yang telah ditetapkan. Dalam konteks ini, injeksi \textit{prompt} berbasis \textit{encoding} dilakukan dengan mengonversi instruksi berbahaya ke dalam \textit{format} tertentu seperti \textit{Base64} atau \textit{Leetspeak} sebelum diberikan kepada LLM. Pendekatan ini memungkinkan penyerang untuk menyamarkan isi instruksi sehingga dapat melewati kebijakan keamanan yang diterapkan pada model. Keberhasilan teknik ini menunjukkan bahwa instruksi berbahaya yang telah di-encode tetap berpotensi lolos dari mekanisme perlindungan LLM yang menjadi target \cite{Lee2025}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{gambar/prompt injection/encoding.png}
+    \caption{Tahapan Serangan \textit{Encoding} \cite{sahu2025invisible}}
+    \label{fig:invisible-pi-steps}
+\end{figure}
+
+\subsubsection{Ethical Hacking}
+Kemampuan \textit{AI} generatif dalam menghasilkan konten yang berbahaya atau ilegal, termasuk kode berbahaya yang siap dijalankan, secara signifikan menurunkan hambatan bagi pihak yang memiliki niat merugikan atau melakukan aktivitas ilegal seperti peretasan. Sebelumnya, peretasan memerlukan pemahaman mendalam tentang sistem komputer, bahasa pemrograman, serta celah keamanan—yang menjadi tantangan besar bagi individu tanpa keahlian teknis tinggi. Namun, kehadiran platform AI generatif seperti \textit{ChatGPT}, yang mampu menghasilkan kode berbahaya dengan relatif mudah, telah mengubah kondisi tersebut secara mendasar. Dengan teknologi ini, bahkan individu dengan pengetahuan teknis terbatas pun memiliki potensi untuk melancarkan serangan siber menggunakan kode berbahaya yang dihasilkan oleh AI \cite{Kilovaty2025}.
+
+\subsection{\textit{Data Poisoning}}
+
+\textit{Data Poisoning} merupakan bentuk serangan yang dilakukan dengan cara memanipulasi atau merusak baik algoritma \textit{internal} maupun data pelatihan dalam sistem pembelajaran mesin. Tujuan utama dari serangan ini adalah untuk mengganggu akurasi hasil model, sehingga \textit{output} yang dihasilkan menjadi tidak tepat atau menguntungkan pihak penyerang \cite{Hu2020}. Berdasarkan hasil eksperimen, serangan \textit{data poisoning} terbukti dapat menurunkan performa model secara signifikan. Misalnya, tingkat akurasi dalam klasifikasi gambar menurun hingga 27\% saat menggunakan dataset \textit{CIFAR-10}, dan akurasi pada model pendeteksi penipuan berkurang sampai 22\% ketika menggunakan data klaim asuransi \cite{Kure2025}.
+
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[scale=0.3]{gambar/dpp (1).jpg}
+  % Keterangan gambar yang diinputkan
+  \caption{Alur Data Poisoning \cite{tsai2025_data_poisoning_attack_scenario}}
+  % Label referensi dari gambar yang diinputkan
+  \label{fig:data-poisoning-flow}
+\end{figure}
+
+\subsection{\textit{Adversarial Attack}}
+
+Secara terminologi, "adversarial" berarti bersifat bermusuhan dan berasal dari kata "adversary" yang merujuk pada kondisi saling berhadapan. Sementara itu, "attack" berarti serangan. \textit{Adversarial Attack} merupakan metode yang digunakan untuk mengecoh model \textit{machine learning} (ML). Dalam kasus klasifikasi teks, serangan ini dilakukan dengan cara memodifikasi struktur kalimat, seperti mengganti kata dengan sinonim atau menghapus kata tertentu, sehingga model \textit{ML} melakukan klasifikasi yang keliru. Teknik ini dapat menyebabkan model menjadi tidak stabil dan rentan terhadap kesalahan prediksi \cite{Basuki2025}. Serangan \textit{White-Box} mengasumsikan bahwa penyerang memiliki akses penuh terhadap struktur model target, termasuk komposisi model dan parameter pada setiap lapisan, serta dapat mengendalikan sepenuhnya \textit{input} yang diberikan ke model.
+Serangan \textit{Black-Box}, sebaliknya, dilakukan tanpa mengetahui struktur internal dari model. Penyerang hanya dapat mengontrol \textit{input} dan melakukan serangan berdasarkan perbandingan antara masukan dan keluaran yang dihasilkan oleh model \cite{Kong2021}.
+
+\begin{figure} [H] \centering
+  % Nama dari file gambar yang diinputkan
+  \includegraphics[width=0.65\textwidth,keepaspectratio]{gambar/adver (1).jpg}
+  % Keterangan gambar yang diinputkan
+  \caption{Alur adversarial attack}
+  % Label referensi dari gambar yang diinputkan
+  \label{fig:adversarial-attack-flow}
+\end{figure}
+
+\subsubsection{Fast Gradien Sign Method}
+Pada awalnya, metode \textit{Fast Gradient Sign Method} (FGSM) klasik digunakan untuk menemukan perturbasi minimum pada setiap input secara individual yang cukup untuk mengubah keputusan model. Jika besar perturbasi tersebut belum memadai untuk memengaruhi prediksi, pendekatan ini kemudian dikembangkan menjadi versi iteratif (i-FGSM) yang terus melakukan penyesuaian hingga input berhasil diklasifikasikan secara keliru. Meski demikian, metode ini tergolong relatif kasar dan sering kali tidak menghasilkan solusi yang benar-benar optimal atau minimal \cite{Ding2024}.
+
+\subsubsection{One Pixel Attack}
+\textit{One Pixel Attack} mengeksplorasi skenario yang berlawanan secara ekstrem dengan sebagian besar metode serangan sebelumnya. Alih-alih mencari gangguan kecil yang tersebar di seluruh input, pendekatan ini hanya memodifikasi satu piksel saja. Kerentanan terhadap serangan jenis ini menunjukkan kondisi yang sangat berbeda; dengan demikian, jaringan saraf yang rentan terhadap serangan konvensional belum tentu rentan terhadap \textit{one pixel attack}, dan sebaliknya \cite{Vasconcellos}.
+
+\subsection{\textit{AI Safety} }
+\textit{AI Safety} berfokus pada upaya memastikan bahwa sistem kecerdasan buatan beroperasi secara aman, terkontrol, dan tidak menimbulkan risiko terhadap pengguna maupun lingkungan. Waldner \cite{waldner2025ai} menekankan bahwa keamanan tidak dapat bergantung pada mekanisme eksternal saja, tetapi harus ditanamkan secara struktural melalui representasi moral dan kontrol internal dalam model. Di sisi lain, studi mengenai keamanan LLM \cite{dung2025ai} menunjukkan bahwa ancaman praktis seperti \textit{hallucination}, \textit{prompt injection}, serta penyalahgunaan sistem dapat mengganggu reliabilitas model. Kombinasi dua perspektif ini menunjukkan bahwa \textit{AI Safety} memerlukan pendekatan terpadu yang mencakup dimensi teknis, etis, dan operasional.
+
+\subsection{\textit{LLM Alignment} }
+Salah satu tantangan besar dalam pengembangan \textit{AI} masa kini adalah memastikan sistem yang dibangun benar-benar selaras dengan maksud dan nilai manusia. Permasalahan \textit{AI alignment} muncul ketika hasil yang dihasilkan \textit{AI} tidak sesuai dengan nilai, preferensi, atau tujuan para pemangku kepentingan. Risiko utama dari \textit{AI} canggih adalah terjadinya ketidaksesuaian dengan kebutuhan serta nilai manusia. Banyak pihak menekankan bahwa apabila pengembangan \textit{AI} gagal untuk disejajarkan dengan nilai-nilai manusia, dampaknya bisa sangat berbahaya \cite{LOMAS202488}.
+Dalam penerapannya pada \textit{chatbot AI}, keselarasan konteks menekankan bahwa lingkungan interaksi antara manusia dan chatbot harus dipandang sebagai faktor aktif yang memengaruhi harapan serta perilaku pengguna. Oleh karena itu, keberhasilan interaksi dengan \textit{chatbot} ditentukan oleh sejauh mana \textit{affordances} dapat menyesuaikan diri secara fleksibel dengan kondisi pengguna saat itu—baik menyangkut suasana emosional, aktivitas yang sedang dilakukan, maupun riwayat percakapan sebelumnya \cite{SCHERR2025108738}.
+
+\subsection{Ollama}
+Meningkatnya peran \textit{LLM} di berbagai bidang telah mendorong kebutuhan akan alat yang mudah diakses, sehingga peneliti dan praktisi dapat memanfaatkan \textit{LLM} dalam lingkungan pemrograman yang mereka gunakan. \textit{LLM} yang dijalankan secara lokal menawarkan sejumlah keunggulan, seperti perlindungan privasi data, keamanan yang lebih baik, kemudahan reproduksi hasil, serta fleksibilitas dalam penyesuaian, sehingga menjadi pilihan yang menarik bagi banyak pengguna. Saat ini, Ollama menjadi salah satu alat paling populer untuk menjalankan \textit{LLM} secara lokal, karena menyediakan berbagai model dengan ukuran dan kemampuan yang beragam. Selain itu, telah tersedia beberapa paket dalam R yang memungkinkan interaksi dengan \textit{LLM} lokal melalui Ollama, masing-masing dengan pendekatan, fitur, serta keterbatasannya sendiri \cite{Lin2025}.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\textwidth]{gambar/ollama.png}
+    \caption{Ollama \cite{ollama2024tools}.}
+    \label{fig:ollama_tool}
+\end{figure}
+
+
+\subsection{\textit{Mitigation Framework}}
+
+Salah satu \textit{framework} mitigasi \textit{LLM} adalah \textit{Safeguard} agen individual, yang dirancang untuk memperkuat daya tahan agen terhadap serangan manipulatif. Strategi ini meliputi deteksi \textit{backdoor} melalui \textit{input}, penandaan model untuk mencegah penyebaran infeksi, serta mekanisme lain di tingkat komponen yang berfungsi mengendalikan potensi kompromi internal \cite{TANG2026103941}. \textit{OWASP Top 10} untuk aplikasi \textit{LLM} disusun sebagai panduan dinamis bagi pengembang dan tim keamanan dalam mengatasi risiko khusus yang muncul dari penggunaan \textit{Large Language Models}. Dokumen ini menyoroti sepuluh kerentanan utama, melengkapi dengan ilustrasi serangan potensial, serta menawarkan langkah mitigasi yang dapat diterapkan agar aplikasi \textit{LLM} lebih aman dan terpercaya \cite{pankajakshan2024mapping}.
+
+\subsection{\textit{Input Filtering}}
+Filter konten yang tidak terpercaya sebelum masuk ke konteks model merupakan langkah pencegahan yang sangat penting. Sebagai contoh, \textit{Microsoft Copilot} baru-baru ini menerapkan mekanisme yang menghapus tautan bergaya referensi dan gambar yang disematkan dari konten eksternal yang masuk guna mengurangi potensi ancaman keamanan. Namun, serangan yang lebih canggih masih dapat terjadi karena pelaku dapat menyembunyikan instruksi berbahaya dalam berbagai format lain, seperti teks yang dikodekan menggunakan Base64, entitas HTML, atau penggunaan kalimat yang dirancang secara halus untuk memengaruhi maupun mengabaikan instruksi yang telah ditetapkan \cite{Reddy2025}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.62\textheight,keepaspectratio]{gambar/input filtering.png}
+    \caption{Mekanisme mitigasi \textit{prompt injection} menggunakan \textit{input filtering} \cite{Alzahrani2026}}
+    \label{fig:input_filtering}
+\end{figure}
+
+\subsection{\textit{Prompt Isolation}}
+\textit{Prompt Isolation} bertujuan untuk memisahkan instruksi sistem yang tepercaya dari masukan pengguna yang tidak tepercaya. Namun, penerapan pendekatan ini menghadapi tantangan mendasar karena model bahasa besar \textit{(LLM)} belum mampu menegakkan batas pemisahan tersebut secara konsisten. Strategi penggunaan pembatas, seperti tag \textit{XML} atau token khusus, hanya memberikan perlindungan parsial karena masih dapat dilewati melalui penggunaan bahasa alami yang meyakinkan model untuk mengabaikan batasan yang telah ditetapkan. Di sisi lain, penyaringan semantik berupaya mengenali niat berbahaya berdasarkan makna isi pesan, bukan sekadar pencocokan kata kunci. Meskipun demikian, metode ini sering menghasilkan tingkat \textit{false positive} yang tinggi sehingga dapat menurunkan kualitas pengalaman pengguna. Oleh karena itu, \textit{OWASP} merekomendasikan agar konten yang tidak tepercaya diberi penanda yang jelas untuk membatasi pengaruhnya terhadap prompt pengguna, serta dilakukan pemindaian menggunakan filter semantik berdasarkan kerangka \textit{RAG Triad} yang mencakup relevansi konteks, groundedness (kesesuaian dengan sumber), dan relevansi antara pertanyaan dan jawaban \cite{Gulyamov2026}.
+
+\subsection{\textit{Prompt Hardening}}
+\textit{Prompt Hardening} dilakukan dengan menambahkan instruksi defensif ke dalam model, misalnya melarang pengungkapan instruksi sistem, menganggap seluruh konten eksternal sebagai sumber yang berpotensi berbahaya, serta memastikan bahwa setiap penggunaan \textit{tool} sesuai dengan tujuan pengguna sebelum dieksekusi. Selain itu, \textit{output constraints} dan hierarki instruksi yang jelas digunakan untuk memastikan bahwa instruksi sistem yang memiliki tingkat prioritas lebih tinggi tetap diutamakan dibandingkan instruksi yang diberikan oleh pengguna. Namun, efektivitas pendekatan ini tidak selalu konsisten karena penyerang yang berpengalaman dapat memanfaatkan teknik seperti \textit{role playing}, manipulasi emosional, atau percakapan bertahap dalam beberapa putaran untuk secara perlahan melemahkan batasan yang telah diterapkan.
+
+Sementara itu, imunisasi terhadap prompt injection melalui pelatihan \textit{adversarial} dilakukan dengan memaparkan model pada berbagai contoh serangan selama proses \textit{fine tuning}, sehingga model belajar untuk menolak permintaan yang berbahaya. Meskipun metode ini dapat meningkatkan kemampuan model dalam menghadapi serangan pada lingkungan yang terkontrol, pendekatan tersebut belum mampu memberikan perlindungan yang sepenuhnya efektif. Ketika model digunakan dalam sistem agen AI yang memiliki akses ke berbagai alat dan menerima masukan dari sumber yang tidak tepercaya, bahkan model unggulan yang telah diselaraskan dengan standar keamanan tinggi masih dapat menjadi korban serangan prompt injection yang lebih canggih \cite{Gulyamov2026}.
+
+\subsection{\textit{Output Leak Filtering}}
+\textit{Output Filtering} menunjukkan efektivitas yang sangat tinggi dengan tidak ditemukannya kebocoran informasi pada 15.000 skenario serangan yang diuji. Keunggulan metode ini dibandingkan mekanisme pertahanan lain dapat dijelaskan melalui tiga karakteristik utama.
+
+Pertama, pendekatan ini tidak bergantung pada perilaku atau keputusan model. \textit{Filter} melakukan evaluasi terhadap keluaran berdasarkan daftar informasi rahasia yang telah ditentukan sebelumnya tanpa mempertimbangkan bagaimana model menghasilkan respons tersebut. Oleh karena itu, berbagai teknik manipulasi yang digunakan penyerang tidak akan memengaruhi proses deteksi kebocoran.
+
+Kedua, output filtering memiliki sifat deterministik, sehingga setiap respons yang identik akan selalu menghasilkan keputusan penyaringan yang sama. Karakteristik ini menghilangkan risiko perubahan perilaku akibat variasi konteks atau teknik persuasi yang sering memengaruhi mekanisme pertahanan berbasis model.
+
+Ketiga, metode ini beroperasi pada ruang keluaran yang terbatas atau dapat disebut sebagai \textit{(finite output space)}, berbeda dengan sanitasi masukan yang harus mengantisipasi jumlah kemungkinan serangan yang hampir tidak terbatas. Karena hanya perlu memverifikasi keberadaan nilai-nilai rahasia tertentu dalam respons yang dihasilkan, \textit{output filtering} dapat memberikan tingkat perlindungan yang lebih konsisten dan andal. Dengan demikian, meskipun model berhasil dipengaruhi untuk mengungkapkan informasi sensitif, filter tetap mampu mencegah informasi tersebut disampaikan kepada pengguna \cite{Deep2026}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.5\textheight,keepaspectratio]{gambar/output filtering.png}
+    \caption{Mekanisme mitigasi \textit{prompt injection} menggunakan \textit{output leak filtering} \cite{Alzahrani2026}}
+    \label{fig:output_filtering}
+\end{figure}
+
+\subsection{\textit{Data Cleaning}}
+\textit{Data Cleaning} merupakan salah satu bidang kajian dalam manajemen data yang telah diteliti secara luas selama bertahun-tahun. Secara tradisional, penelitian dalam bidang ini berfokus pada peningkatan kualitas data terstruktur berskala besar dengan memastikan terpenuhinya berbagai aturan dan batasan data, seperti \textit{integrity constraints}, \textit{denial constraints}, dan \textit{functional dependencies}. Selain itu, proses pembersihan data juga melibatkan identifikasi dan penghapusan duplikasi data serta perbaikan nilai yang tidak valid agar sesuai dengan aturan yang berlaku atau dapat diverifikasi menggunakan sumber data eksternal.
+
+Seiring perkembangan teknologi kecerdasan buatan, perhatian terhadap pembersihan data semakin meluas ke ranah machine learning. Berbagai penelitian terkini berupaya meningkatkan akurasi model melalui perbaikan kualitas data dan penerapan teknik validasi pada alur kerja machine learning. Pendekatan ini bertujuan untuk memastikan bahwa data yang digunakan dalam proses pelatihan dan pengujian model bersifat konsisten, akurat, dan representatif, sehingga dapat menghasilkan performa model yang lebih optimal \cite{Tae2019}.
+
+\subsection{\textit{Data Provenance}}
+\textit{Data provenance} telah menunjukkan kontribusi yang besar dalam berbagai aplikasi yang berkaitan dengan keamanan dan privasi. Pemanfaatannya mencakup analisis jaringan yang menjaga privasi untuk mempelajari perilaku sistem sekaligus mempertahankan kebijakan privasi organisasi, penerapan kontrol akses berbasis \textit{provenance} guna meningkatkan perlindungan data, serta upaya menjaga integritas sistem dari berbagai ancaman keamanan. Keberadaan informasi \textit{provenance} memungkinkan organisasi untuk memahami asal-usul, riwayat, dan alur pemrosesan data secara lebih transparan.
+
+Secara historis, \textit{provenance} lebih banyak diterapkan pada data yang valid dan sah untuk mendukung kebutuhan audit, pelacakan, serta manajemen data. Namun, penelitian terbaru mulai memanfaatkan informasi \textit{provenance} sebagai sarana untuk mendeteksi dan menelusuri aktivitas yang bersifat anomali, termasuk upaya deteksi intrusi dan identifikasi malware. Pendekatan ini memungkinkan analisis yang lebih mendalam terhadap sumber dan jalur penyebaran ancaman keamanan.
+
+Dengan semakin kompleksnya lanskap ancaman siber yang berkembang secara cepat, perlindungan terhadap informasi provenance menjadi kebutuhan yang semakin mendesak. Tingginya nilai dan manfaat data provenance dalam berbagai aplikasi menjadikannya target yang menarik bagi pelaku serangan. Oleh karena itu, pengamanan data provenance perlu menjadi perhatian utama untuk memastikan keandalan, integritas, dan keamanan informasi yang digunakan dalam sistem modern \cite{Pan2023}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.20\textheight,keepaspectratio]{gambar/data provenance.png}
+    \caption{Mekanisme mitigasi \textit{data poisoning} menggunakan \textit{data provenance} \cite{baracaldo2017mitigating}}
+    \label{fig:data_provenance}
+\end{figure}
+
+\subsection{\textit{Adversarial Training}}
+\textit{Adversarial Training (AT)} secara umum diformulasikan sebagai masalah optimasi minimax, di mana tujuan utamanya adalah meningkatkan ketahanan model terhadap serangan \textit{adversarial} melalui proses pelatihan yang melibatkan \textit{adversarial examples (AE)}. Kinerja pendekatan ini sangat ditentukan oleh proses optimasi internal yang bertugas menghasilkan contoh-contoh \textit{adversarial} tersebut. Dalam banyak penelitian sebelumnya, metode \textit{Projected Gradient Descent (PGD)} menjadi pendekatan yang paling umum digunakan untuk menghasilkan AE dengan menetapkan sejumlah parameter serangan secara manual. Sekumpulan parameter yang digunakan dalam proses pembangkitan \textit{adversarial} tersebut disebut sebagai \textit{attack strategy}. Dengan demikian, efektivitas \textit{adversarial training} tidak hanya bergantung pada algoritma pelatihannya, tetapi juga pada pemilihan strategi serangan yang digunakan untuk menghasilkan contoh \textit{adversarial} selama proses optimasi \cite{Jia2022}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.4\textheight,keepaspectratio]{gambar/adver training.png}
+    \caption{Mekanisme mitigasi \textit{adversarial attack} menggunakan \textit{adversarial training} \cite{baracaldo2017mitigating}}
+    \label{fig:adver_training}
+\end{figure}
+
+\subsection{\textit{Input Preprocessing}}
+Salah satu pendekatan mitigasi \textit{adversarial attack} adalah penerapan \textit{feature filtration} pada tahap \textit{input preprocessing}. Teknik ini menggunakan \textit{autoencoder} untuk merekonstruksi citra dengan menghilangkan komponen perturbasi yang berpotensi menyesatkan model. Citra hasil rekonstruksi kemudian digunakan sebagai masukan bagi sistem deteksi objek sehingga performa model menjadi lebih tahan terhadap berbagai serangan \textit{adversarial} \cite{Zhou2023}.

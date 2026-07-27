@@ -1,0 +1,45 @@
+\chapter{PENDAHULUAN}
+\label{chap:pendahuluan}
+
+% Ubah bagian-bagian berikut dengan isi dari pendahuluan
+
+
+\section{Latar Belakang}
+\label{sec:latarbelakang}
+
+Perkembangan pesat teknologi kecerdasan buatan (\textit{Artificial Intelligence}/\textit{AI}) telah mengubah cara manusia berinteraksi dengan sistem digital. Salah satu implementasi yang paling menonjol dari kemajuan ini adalah \textit{chatbot} atau \textit{conversational agent}, yaitu sistem komunikasi berbasis \textit{AI} yang memungkinkan pengguna berinteraksi melalui teks maupun suara. \textit{Chatbot} telah digunakan secara luas dalam berbagai bidang, seperti layanan pelanggan, perbankan, transportasi, pendidikan, dan kesehatan, karena kemampuannya memberikan layanan secara cepat, efisien, dan tanpa batas waktu \cite{Hasal2021}.
+
+Meskipun pemanfaatan \textit{chatbot} dalam pelayanan publik menunjukkan potensi besar dalam meningkatkan efisiensi dan aksesibilitas, implementasinya masih menghadapi sejumlah tantangan signifikan. Salah satu isu utama adalah kerentanan terhadap kebocoran data pribadi pengguna. Berdasarkan laporan \textit{National Cyber Security Index} (NCSI) tahun 2022, Indonesia memperoleh skor 28,96 dalam aspek keamanan data, menempatkannya sebagai negara dengan peringkat ketiga terendah di antara anggota G-20. Pada tahun berikutnya, skor Indonesia meningkat menjadi 63,64 poin, namun secara global masih berada di posisi ke-49, tertinggal 31,17 poin dari Belgia yang menduduki peringkat pertama sebagai negara dengan sistem keamanan siber terbaik \cite{Sasya2024}.
+
+Di tengah pesatnya perkembangan teknologi kecerdasan buatan, integrasi \textit{Large Language Model (LLM)} seperti \textit{GPT-4}, \textit{LLaMA}, dan \textit{PaLM2} ke dalam berbagai aplikasi modern telah membawa kemajuan signifikan dalam pemrosesan dan pemahaman bahasa alami. Model-model ini mampu meningkatkan kualitas interaksi antara sistem dan pengguna melalui kemampuan generatif yang semakin canggih. Namun, di balik kemajuan tersebut, muncul tantangan baru dalam aspek keamanan sistem. Menurut Liu et al, penerapan \textit{LLM} dalam layanan nyata membuka celah terhadap jenis serangan baru yang dikenal sebagai \textit{prompt injection attack}. Serangan ini dilakukan dengan menyisipkan instruksi berbahaya ke dalam prompt, sehingga dapat memanipulasi perilaku model dan menghasilkan keluaran yang sesuai dengan tujuan penyerang. Ancaman ini menyoroti pentingnya pengembangan sistem pertahanan yang mampu mengidentifikasi dan menangkal manipulasi terhadap model bahasa besar dalam konteks aplikasi publik dan komersial \cite{Liu2024}. Penelitian ini bertujuan untuk menganalisis bentuk-bentuk serangan yang dapat mengancam keamanan \textit{LLM} serta mengevaluasi strategi mitigasi yang dapat diterapkan untuk menjaga keandalan dan keamanan sistem. Dengan pemahaman yang lebih komprehensif, diharapkan pengembangan teknologi \textit{LLM} ke depan dapat dilakukan secara lebih aman, bertanggung jawab, dan sesuai dengan prinsip perlindungan data pengguna.
+
+\section{Rumusan Masalah}
+\label{sec:permasalahan}
+
+Dalam penelitian ini, rumusan masalah yang akan dibahas adalah sebagai berikut:
+\begin{enumerate}
+    \item Apa saja jenis vektor serangan umum yang dapat mengancam keamanan \textit{Large Language Model (LLM)}?
+    \item Bagaimana tingkat kerentanan \textit{LLM} terhadap masing-masing vektor serangan tersebut?
+    \item Strategi mitigasi apa yang dapat diterapkan untuk mengurangi risiko serangan terhadap \textit{LLM}?
+\end{enumerate}
+
+\section{Tujuan}
+\label{sec:Tujuan}
+
+Tujuan dari penelitian ini adalah untuk mengidentifikasi berbagai jenis vektor serangan yang umum terjadi pada sistem \textit{Large Language Model (LLM)}, seperti \textit{prompt injection}, \textit{data poisoning}, dan \textit{adversarial attack}, yang berpotensi mengancam keamanan dan integritas sistem. Penelitian ini juga bertujuan untuk menganalisis tingkat kerentanan \textit{LLM} terhadap masing-masing jenis serangan tersebut, dengan mempertimbangkan faktor-faktor teknis dan operasional yang memengaruhi risiko eksploitasi. Selain itu, penelitian ini berfokus pada perumusan strategi mitigasi yang efektif untuk mengurangi dampak serangan, baik melalui pendekatan teknis seperti penguatan arsitektur model maupun kebijakan pengamanan sistem.
+
+\section{Batasan Masalah}
+\label{sec:batasanmasalah}
+
+Agar penelitian ini terarah dan terfokus pada tujuan yang telah ditetapkan, maka ruang lingkup pada penelitian ini dibatasi pada beberapa hal berikut:
+
+\begin{enumerate}
+    \item Penelitian ini difokuskan pada analisis kerentanan dan strategi mitigasi terhadap vektor serangan umum yang mengancam sistem \textit{Large Language Model (LLM)}, khususnya yang mendukung input \textit{multimodal} berupa teks dan citra (gambar).
+    \item Model yang dikaji adalah \textit{LLM} generatif yang telah diintegrasikan ke dalam sistem interaktif berbasis \textit{multimodal}, dengan fokus pada kemampuan memahami dan merespons input dalam skenario pemrosesan bahasa alami dan konten visual.
+    \item Strategi mitigasi yang dikaji terbatas pada pendekatan teknis seperti penguatan arsitektur model dan pembatasan akses terhadap sumber data.
+\end{enumerate}
+
+\section{Manfaat}
+
+% Ubah paragraf berikut sesuai dengan tujuan penelitian dari tugas akhir
+Manfaat dari penelitian ini adalah memberikan kontribusi terhadap pemahaman yang lebih mendalam mengenai potensi ancaman keamanan yang dihadapi oleh sistem \textit{Large Language Model (LLM)} dalam berbagai aplikasi digital. Penelitian ini diharapkan dapat menjadi acuan bagi pengembang dan praktisi teknologi dalam mengidentifikasi titik-titik kerentanan yang rentan dieksploitasi oleh pelaku serangan siber. Selain itu, hasil penelitian ini juga dapat membantu merumuskan strategi mitigasi yang lebih efektif dan adaptif dalam menghadapi berbagai jenis vektor serangan, sehingga dapat meningkatkan ketahanan sistem \textit{LLM} secara keseluruhan.
